@@ -1,4 +1,4 @@
-# Promo film — brief and brainstorm (v2, for discussion)
+# Promo film — brief, decisions and storyline (v3)
 
 Status: **research and proposal**. Nothing here is decided until Kurt and Niko
 agree it and it is copied into `PROJECT.md`. Sources: the WED Hackathon
@@ -13,7 +13,7 @@ Kurt pasted, and the reference film (Apple, "Intention", 1:31).
 |---|---|---|
 | Deadline | **12 December 2026, 23:59 UTC** | Three days from 9 Dec. Plan below. |
 | Deliverables | a 5-minute video, a team photo, a written submission (English) | The film is one of three pieces; the text carries the detail. |
-| Team | **3 to 5 participants**, led by an engineering student or young engineer under 30 | Kurt + Niko is two. **Who is the third member?** |
+| Team | **3 to 5 participants**, led by an engineering student or young engineer under 30 | Kurt, Niko and Danilo Di Berard. |
 | Language | video may be in another language, but then with English subtitles | Music plus English on-screen type avoids subtitles altogether. |
 | Copyright | original material where possible; music and stock must be copyright-free or licensed | Music is a real task: licensed track or our own. No Apple audio. |
 | AI | allowed, also for visualisations, but must not mislead about potential or feasibility | Keep the "demo data" honesty of the app: 50 ha reference scenario, plans precomputed from a formulated optimisation. No overclaiming. |
@@ -117,8 +117,9 @@ Then the acronym, with the joke: **S**ecure **P**rogramming **I**n **L**and
 dedication ("for Spile"). If she should stay recognisable as a dog, the
 outline is redrawn by hand instead.
 
-Needs Niko's yes on how personal this gets, and whether the photo may be
-published (WFEO may reuse the video).
+Niko has agreed to the personal thread and Kurt decides how far it goes
+(9 Dec). Decided: Spile is shown as a real dog who gets up and walks, not only
+as territory. The photo stays out of git until we agree it may be public.
 
 ## 7. How to use the five minutes — three options
 
@@ -137,39 +138,54 @@ because the autoplay exists.
 **C. One integrated 5 minutes**, app shots woven into the film. Strongest
 if it works, riskiest in three days.
 
-### The film in option B, first beat sheet (3:00)
+## 8. Decisions (Kurt, 9 Dec; Niko agreed to the personal thread)
 
-| Time | Beat | Picture (abstract) | Type (examples, not final) |
-|---|---|---|---|
-| 0:00–0:25 | Spile | photo → outline → territory → name, acronym, the (E) | *this is spile.* |
-| 0:25–0:55 | The circulatory system | a network of dots and lines: villages, a station, a road, a rail, a wire; pulses travel along it | *every morning / a region moves* |
-| 0:55–1:20 | One tree | a vertical line tips like a clock hand onto a horizontal one; the link breaks; the outage cascades through the network, nodes go dark | *it takes one tree* |
-| 1:20–1:50 | Measure | d ≤ h; dots multiply into 443 zones on the territory; colour arrives: red, amber, green | *taller than its distance to the line* |
-| 1:50–2:20 | Price and decide | risk becomes euros; four bars, one threshold line; the optimum under it; red turns green | *45 k€ a year / or 30* |
-| 2:20–2:45 | Act together | the ring fills: Plan, Request, Procurement; three roles, one pin | *one pin. three roles.* |
-| 2:45–3:00 | Close | the ring becomes a growth ring; Spile's outline returns once | *SPILE — For Reliable Infrastructure* |
+| # | Question | Decision |
+|---|---|---|
+| 1 | Third member | **Danilo Di Berard**, Niko's brother, electrical engineer |
+| 2 | Shape of the 5 minutes | **Option B**: film, then the real demo, then the team |
+| 3 | On camera | Kurt and Niko, filmed on 11 Dec or the morning of 12 Dec (Italian time) |
+| 4 | Sound | copyright-free music in the background, no voice, English on-screen type |
+| 5 | Look | the pitch deck's: **near-black ground** with its teal-violet-pink glow, neon rings, Outfit and JetBrains Mono; switch to a light ground at act breaks, as the reference does |
+| 6 | Spile | **a real dog**: he gets up out of the photo, trots, crosses roads and rails, meets the grid. He is the guide through the film |
+| 7 | Framing | transport first; the grid is what transport runs on |
 
-Pacing note: the reference changes phrase every ~4 s; 3 minutes at that pace
-is ~45 phrases, which is a lot of reading. Vary the rhythm: long wordless
-passages where the network moves, two background switches as act breaks
-(light → dark at "one tree", back to light at "decide").
+Source of the look: `docs/pitch/SPILE-pitch-deck.pptx`. Palette in
+`src/brand/palette.ts`: ground `#0c0f0c`, type `#f3f5ef`, secondary `#8e938b`,
+role accents cyan `#5ac8fa` (Risk Manager), violet `#b48cff` (Operator), pink
+`#ff7ab8` (Procurement), risk red / amber / green only for risk.
 
-## 8. Decisions needed now
+## 8b. Storyline v1 — the film (3:00), Spile as the guide
 
-1. Third team member (rules: 3–5). Who, and do they appear?
-2. Option A, B or C (my pick: **B**).
-3. Do you two appear on camera, and can it be filmed before 11 Dec?
-4. Music: which licensed or copyright-free track? (We cannot use the Apple one.)
-5. Ground: reference light grey / near-black, or SPILE's misty grey-green /
-   near-black? (My pick: SPILE's, so the film and the app match.)
-6. Spile: recognisable dog, or dog-becomes-territory? Niko's call.
-7. Transport-first framing (road and rail lead, grid supports): agreed?
+Ground: **D** near-black, **L** light (`#c5c8c1`). Type: one phrase at a time,
+lowercase, word by word. Example type only; wording to be agreed.
+
+| Time | Gr. | Act | Picture | Type |
+|---|---|---|---|---|
+| 0:00–0:12 | D | Spile | the photo fills the screen; a line traces him; the photo dissolves | — |
+| 0:12–0:20 | D | | the outline breaks into dots; the dots gather; Spile stands up | *this is spile* |
+| 0:20–0:35 | D | His territory | he trots: a road (a car passes), a railway (a train passes), the power lines | *every day, a road / a railway / and the lines that keep them running* |
+| 0:35–0:55 | D | The network | the side view tilts up into a map: villages as dots, roads, rail and wires as lines, pulses of traffic travelling along them; Spile is a small dot moving with them | *a region moves on a few lines / transport is its circulatory system* |
+| 0:55–1:20 | D | One tree | Verbania, November 2019. Snow falls as dots. One tree leans, tips like a clock hand, touches the wire. The link snaps; the dark spreads node by node; a road closes, a train stops. Spile stops and sits | *verbania, november 2019 / 5,000 customers without power / up to 48 hours* |
+| 1:20–1:30 | D→L | The question | the whole frame fills with one white circle; the ground turns light | *what if we knew which tree?* |
+| 1:30–2:00 | L | Measure | a tree and a line; the tree swings down: if its height reaches the line, it is in reach (**d ≤ h**). Spile sits beside it for scale. One tree becomes 146 on a hillside, then dots across Verbania's 14 km block; the colour arrives: red, amber, green | *taller than its distance to the line / risk = likelihood × consequence* |
+| 2:00–2:30 | L | Price and decide | the red zone becomes a number; four bars; one bright threshold line; the optimum lands under it; red turns green; the trees that do not matter stay | *45 k€ a year of risk / a 30 k€ plan clears it / the forest stays* |
+| 2:30–2:50 | D | Act together | the ring fills in three colours: Plan (cyan), Request (violet), Procurement (pink); three roles look at one pin. Spile trots across the network again, everything running | *one pin. three roles. / free data. any municipality.* |
+| 2:50–3:00 | D | Close | the ring slows into a tree's growth ring; Spile lies down beside it, as in the photo | *SPILE — For Reliable Infrastructure / for spile* |
+
+Then **3:00–4:30** the demo, recorded from the real app with `?auto`, framed on
+the near-black ground with the deck's eyebrows, and **4:30–5:00** Kurt and
+Niko on camera, Danilo named, team photo, the close.
+
+Numbers in the film: the 2019 outage figures come from the pitch deck (slide 2;
+source to be confirmed before we show them). The 45 / 30 k€ and 146 trees are
+the app's 50 ha reference scenario (PROJECT.md) and are labelled as such.
 
 ## 9. Three-day plan (proposal)
 
 | Day | Film | Around it |
 |---|---|---|
-| 9 Dec | decisions above; storyline and type locked | third member; music chosen |
-| 10 Dec | build the film scenes in Remotion; first full render in the evening | record the app with `?auto`; film the team intro |
-| 11 Dec | polish, music edit, demo block and team close assembled; render v1 | written submission drafted |
-| 12 Dec | fixes only; final render; upload well before 23:59 UTC | team photo; submit |
+| 9 Dec | decisions taken; storyline v1; Spile walk trial | music shortlist |
+| 10 Dec | build the film scenes in Remotion; first full render in the evening | record the app with `?auto` |
+| 11 Dec | polish, music edit, demo block assembled; render v1 | team filmed (or 12 Dec morning); written submission drafted |
+| 12 Dec | team footage cut in; final render; upload well before 23:59 UTC | team photo; submit |

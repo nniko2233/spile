@@ -151,3 +151,8 @@ Touched: video/CREATIVE.md, video/src/spile/*, video/src/Root.tsx, video/.gitign
 For A: none of your files changed. Deadline for the hackathon submission is 12 Dec 23:59 UTC (organisers' kit); the rules want teams of 3 to 5. `video/CREATIVE.md` has the brief and three options for the 5 minutes; option B plans 90 s of the real app recorded with `?auto`, so please keep `?auto` working.
 Blocked on: Kurt and Niko's decisions in video/CREATIVE.md section 8
 
+## 2026-12-09 — promo film: decisions, storyline v1, Spile walk trial; pitch deck added
+Touched: docs/pitch/SPILE-pitch-deck.pptx (new), video/CREATIVE.md, video/src/brand/*, video/src/spile/*, video/public/fonts/*, PROJECT.md
+For A: none of your files changed. The film's demo block (3:00–4:30) will be recorded from `?auto`; please keep it working and tell me here if its timing changes.
+Blocked on: nothing
+

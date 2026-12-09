@@ -668,3 +668,14 @@ Append-only. One line each: what was decided, why.
   `video/` directory with its own dependencies, so the vanilla demo keeps no
   build step. Outfit is bundled rather than fetched, because renders must not
   depend on Google Fonts being reachable.
+- **2026-12-09** Kurt: the hackathon entry is film + demo + team in 5 minutes:
+  a 3-minute motion film, 90 s of the real app recorded with `?auto`, 30 s of
+  Kurt and Niko on camera. Third team member Danilo Di Berard. Music only,
+  copyright-free, English on-screen type, no voice.
+- **2026-12-09** Kurt: the film takes the pitch deck's look (near-black ground,
+  teal-violet-pink glow, neon rings, Outfit and JetBrains Mono), switching to a
+  light ground at act breaks. The deck is now in `docs/pitch/`.
+- **2026-12-09** Kurt (Niko agreed): the film opens on Spile, the dog SPILE is
+  named after. He gets up out of his photo as a line drawing and walks through
+  the film. Transport leads the story; the grid is what transport runs on.
+
