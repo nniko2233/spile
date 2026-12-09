@@ -3,7 +3,7 @@
 Self-contained Remotion app for the SPILE promo film. It shares nothing with the
 demo app in the repo root: its own `package.json`, `node_modules`, fonts.
 
-Status: setup only. `SetupTest` is a 5 s check animation, not part of the film.
+Status: film v1 (`Film`, 3:00) in seven acts, one file each in `src/scenes/`; `SetupTest` is the old setup check.
 The narrative, storyboard and look are being worked out; see `CREATIVE.md`.
 
 ## Run

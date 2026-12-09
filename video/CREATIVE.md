@@ -1,4 +1,4 @@
-# Promo film — brief, decisions and storyline (v4)
+# Promo film — brief, decisions and storyline (v5)
 
 Status: **research and proposal**. Nothing here is decided until Kurt and Niko
 agree it and it is copied into `PROJECT.md`. Sources: the WED Hackathon
@@ -148,8 +148,8 @@ if it works, riskiest in three days.
 | 2 | Shape of the 5 minutes | **Option B**: film, then the real demo, then the team |
 | 3 | On camera | Kurt and Niko, filmed on 11 Dec or the morning of 12 Dec (Italian time) |
 | 4 | Sound | copyright-free music in the background, no voice, English on-screen type |
-| 5 | Look | the pitch deck's: **near-black ground** with its teal-violet-pink glow, neon rings, Outfit and JetBrains Mono; switch to a light ground at act breaks, as the reference does |
-| 6 | Spile | ~~a real dog who walks~~ (tried, too literal). **Spile is one dot**: the photo closes into it, and it is the one light that stays on |
+| 5 | Look | the pitch deck's: **near-black ground** (plain, no glow; the teal-violet-pink gradient only rings out when the tree hits the line), neon rings, Outfit and JetBrains Mono; switch to a light ground at act breaks, as the reference does |
+| 6 | Spile | ~~a real dog who walks~~, ~~his photo~~ (both dropped). **Spile is one dot**, the first thing on screen and the one light that stays on |
 | 7 | Framing | transport first; the grid is what transport runs on |
 
 Source of the look: `docs/pitch/SPILE-pitch-deck.pptx`. Palette in
@@ -157,37 +157,33 @@ Source of the look: `docs/pitch/SPILE-pitch-deck.pptx`. Palette in
 role accents cyan `#5ac8fa` (Risk Manager), violet `#b48cff` (Operator), pink
 `#ff7ab8` (Procurement), risk red / amber / green only for risk.
 
-## 8b. Storyline v2 — the film (3:00), abstract
+## 8b. The film as built (v1 render, 3:00, `Film` composition)
 
-Rule: **only dots, lines and circles**, as in the reference. No pictograms
-of trees, cars, trains or dogs. The one photograph is Spile's, for a few
-seconds at the start. Ground: **D** near-black, **L** light. Type is example
-only.
+Rule: **only dots, lines and circles**. No photograph. Ground: **D** plain
+near-black, **L** light `#c5c8c1`. Each act is its own composition in Studio
+(`Acts/…`) and its own file in `src/scenes/`.
 
-| Time | Gr. | Act | Shapes | Type |
+| Time | Act (file) | Gr. | Shapes | Type |
 |---|---|---|---|---|
-| 0:00–0:07 | D | Spile | the photo closes into a circle, then into one dot | *this is spile* |
-| 0:07–0:20 | D | The network | other dots appear; lines join them; cyan pulses run along the lines (traffic, power, people) | *a region moves on a few lines* |
-| 0:20–0:30 | D | One tree | a short line grows beside one link, tips over like a clock hand, touches it; a ring flashes; the link breaks; the dark spreads node by node | *it takes one tree / to stop them all* |
-| 0:30–0:35 | D→L | The question | only Spile's dot stays lit; it grows into the light ground | *what if we knew which one?* |
-| 0:35–1:05 | L | Measure | the line and the link again, now with a circle of radius h around the line's foot: the circle reaches the link or it does not (**d ≤ h**). Then many short lines, many circles; the ones that reach become dots that gather into a cloud | *taller than its distance to the line* |
-| 1:05–1:35 | L | Likelihood × consequence | two rows of dots multiply into a grid; each dot takes red, amber or green: the first colour in the film | *risk = likelihood × consequence* |
-| 1:35–2:05 | L | Price | the red dots heap into a pile (the reference's "abundance") and become a number; one bright horizontal line drops in: the acceptable level | *45 k€ a year of risk / or a 30 k€ plan* |
-| 2:05–2:25 | L→D | Decide | four lines of different length against the threshold; three are cut or greyed, one stays; the red dots turn green; most dots are left untouched | *the forest stays* |
-| 2:25–2:45 | D | Act together | three arcs close into one ring: cyan, violet, pink; the network from 0:07 returns, all lit, pulses running | *one pin. three roles.* |
-| 2:45–3:00 | D | Close | the ring slows and multiplies into growth rings around Spile's dot | *SPILE — For Reliable Infrastructure / for spile* |
+| 0:00–0:21 | 1 Opening | D→L | one dot (Spile); the network appears, white pulses run; a short line tips onto a link; gradient rings ring out from the impact; the dark spreads node by node; Spile's dot grows into the light | *this is spile / a region moves on a few lines / it takes one tree / to stop them all / what if we knew which one?* |
+| 0:21–0:51 | 2 Measure | L | an upright line and a tree beside it; d and h; the fall circle reaches the line (d ≤ h); many trees, many circles; the reaching ones gather into 146 dots | *every tree has a height / and a distance to the line / if it falls, it lands inside this circle / taller than its distance: in reach / so we measured the whole forest, from space / most can fall without touching anything / on one hillside, 146 can not / canopy height, terrain, network: all open data* |
+| 0:51–1:19 | 3 Risk | L | the dots spread by likelihood, then by consequence; a 4 × 4 grid; the first colour (red, amber, green); the whole territory as a field of zones | *how likely is it to fall? / and what would it stop … / risk = likelihood × consequence / the same question, for a whole territory / 443 zones. 196 red. / and none of it yet has a price* |
+| 1:19–1:45 | 4 Price | L | red zones fall into a heap; a ring for one fire; the acceptable level drops across the heap; what is above it turns red | *risk has a price / on one 50 ha hillside: 45 k€ a year … / 450 k€ for a single fire / and a level of risk we can accept / everything above it, a plan must remove …* |
+| 1:45–2:15 | 5 Decide | L→D | four plans as lines: cost to the left, risk left to the right; the acceptable level stands upright; two fail, one is dearer, one clears it; red turns green; a dark circle closes the act | *four ways to act / … two leave too much / one costs more than it has to / one clears the line for the least: 30 k€ a year / the red turns green / and the rest of the forest stays* |
+| 2:15–2:40 | 6 Together | D | three arcs close into one ring, cyan, violet, pink, with the role names; the ring settles on Spile's dot; the network returns, lit | *the risk manager saves a plan / the operator asks for the cut / procurement sends the work order / one pin. three roles. / and the region keeps moving / free data. any municipality.* |
+| 2:40–3:00 | 7 Close | D | growth rings open around Spile's dot; SPILE, the acronym with its (E), the slogan | *for spile* |
 
-The verbania 2019 figures (deck slide 2) can sit on the dark act at 0:20 if
-they have a source; otherwise the act runs without numbers.
+Numbers on screen are the app's 50 ha reference scenario and zone counts
+(PROJECT.md). The 2019 outage figures are not used (no source yet).
 
-Then **3:00–4:30** the demo (`?auto`), framed on the near-black ground, and
-**4:30–5:00** Kurt and Niko on camera, Danilo named, the team photo.
+Then **3:00–4:30** the demo (`?auto`) and **4:30–5:00** Kurt and Niko on
+camera, Danilo named, the team photo.
 
 ## 9. Three-day plan (proposal)
 
 | Day | Film | Around it |
 |---|---|---|
-| 9 Dec | decisions taken; storyline v2 (abstract); opening built (0:00–0:35) | music shortlist |
+| 9 Dec | decisions taken; all seven acts built; film v1 rendered (3:00, no music) | music shortlist |
 | 10 Dec | build the film scenes in Remotion; first full render in the evening | record the app with `?auto` |
 | 11 Dec | polish, music edit, demo block assembled; render v1 | team filmed (or 12 Dec morning); written submission drafted |
 | 12 Dec | team footage cut in; final render; upload well before 23:59 UTC | team photo; submit |

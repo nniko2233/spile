@@ -156,3 +156,8 @@ Touched: docs/pitch/SPILE-pitch-deck.pptx (new), video/CREATIVE.md, video/src/br
 For A: none of your files changed. The film's demo block (3:00–4:30) will be recorded from `?auto`; please keep it working and tell me here if its timing changes.
 Blocked on: nothing
 
+## 2026-12-09 — promo film v1: seven acts, 3:00
+Touched: video/src/** (scenes, Film), video/CREATIVE.md, PROJECT.md
+For A: none of your files changed.
+Blocked on: music choice (Kurt), team footage (11-12 Dec)
+

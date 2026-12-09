@@ -682,4 +682,8 @@ Append-only. One line each: what was decided, why.
   lines and circles. The walking line-drawn dog and the traced outline were
   tried and dropped as too literal. Spile's photo closes into one dot, and
   that dot is Spile through the film.
+- **2026-12-09** Kurt: no photograph in the film; Spile is a dot from the first
+  frame. The ground is plain near-black (no glow); the deck's teal-violet-pink
+  gradient appears once, as the rings when the tree hits the line. Film v1 is
+  seven acts, 3:00, in `video/src/scenes/`.
 
