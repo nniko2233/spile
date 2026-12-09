@@ -146,3 +146,8 @@ For A: none of your files changed, and nothing in the demo loads `video/`. It is
 - Creative direction is only a proposal (`video/CREATIVE.md`); it goes into PROJECT.md once Kurt agrees it.
 Blocked on: nothing
 
+## 2026-12-09 — promo film: hackathon brief, reference analysis, Spile opening trial
+Touched: video/CREATIVE.md, video/src/spile/*, video/src/Root.tsx, video/.gitignore, PROJECT.md
+For A: none of your files changed. Deadline for the hackathon submission is 12 Dec 23:59 UTC (organisers' kit); the rules want teams of 3 to 5. `video/CREATIVE.md` has the brief and three options for the 5 minutes; option B plans 90 s of the real app recorded with `?auto`, so please keep `?auto` working.
+Blocked on: Kurt and Niko's decisions in video/CREATIVE.md section 8
+

@@ -422,6 +422,11 @@ npm run dev` (Studio on port 3000).
 
 Status: setup only, one 5 s check composition (`SetupTest`). Creative direction
 is a proposal in `video/CREATIVE.md`; nothing in it holds until it is copied here.
+Target: the 2027 WFEO Hackathon, Challenge 4 (Resilient Urban and Territorial
+Transport Systems). Rules from the organisers' kit: a 5-minute video, a team
+photo and an English written submission, due **12 December 2026, 23:59 UTC**;
+teams of 3 to 5; music and footage copyright-free or licensed; AI allowed but
+must not misrepresent feasibility. Brief and options: `video/CREATIVE.md`.
 The film follows the Look and the UI rules of this file: risk colours only mean
 risk, the white ring only means progress, slogan "For Reliable Infrastructure".
 
