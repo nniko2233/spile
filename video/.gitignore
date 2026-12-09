@@ -28,3 +28,6 @@ tmp/
 .env.*
 .DS_Store
 Thumbs.db
+
+# Personal photos (Spile): kept out of git until Niko and Kurt agree to commit them
+public/private/
