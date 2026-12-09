@@ -592,6 +592,11 @@ body[data-screen="area"] .map-tools { left: calc((100vw - var(--spile-area-w)) /
 tr.is-assigned .status { box-shadow: 0 0 22px rgba(255, 255, 255, .35); }
 tr.is-assigned td { animation: row-flash 1.6s ease; }
 .screen .dash-procure { height: 28px; padding: 0 12px; font-size: 10px; letter-spacing: .08em; }
+/* Narrow window: region under the request ID; the header wraps instead of pushing its button off screen. */
+.dash-sub { display: block; margin-top: 3px; font-size: 11px; color: var(--ink-3); white-space: nowrap; }
+.dash.is-narrow .dash-head { flex-wrap: wrap; gap: 10px 16px; }
+.dash.is-narrow .dash-head .btn { margin-left: auto; }
+.dash.is-narrow .dash-stats li:nth-child(n+3) { display: none; }
 @keyframes row-flash { 30% { background: rgba(255, 255, 255, .12); } }
 
 /* ------------------------------------------------------------ 10. final */

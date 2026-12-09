@@ -258,6 +258,11 @@ invoice), **Done** (evidence, verified), and four counters (in procurement,
 assigned, verified, invoices disputed). Three rows: this job and the two sample
 rows of the spec. The request ID opens the operator's request, read only.
 
+In a window under 1240 px wide the region moves under the request ID, the
+secondary columns (planned dates, order value and number, invoice, evidence,
+verified) drop out, and "Procure resources" also sits in the dashboard header,
+so the action is never off screen.
+
 **Procure resources** on the row (or a tap on the pin) opens the assignment,
 steps P1 to P4 of the spec: ranked suggested contractors and the one chosen,
 contract route and price against the estimate, schedule inside the operator's
@@ -645,3 +650,5 @@ Append-only. One line each: what was decided, why.
   the three views. "Demo data" moves to the top left on a phone, because every
   bottom edge is a sheet. Nothing changes above 640 px. Landscape phones get the
   desktop layout.
+- **2026-12-09** Dashboard drops its secondary columns under 1240 px and repeats
+  "Procure resources" in its header: at 820 px the row button was off screen.

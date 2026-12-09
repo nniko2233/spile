@@ -138,3 +138,12 @@ For A: none of your files changed. One `@media (max-width: 640px)` block at the 
 - Ran headless with `?auto=fast` at 390×844, 360×640 and 1440×900: full flow to screen 10, no page errors, no horizontal overflow.
 - The QR code points at https://nniko2233.github.io/spile/ and only works once the repo is public and GitHub Pages serves `main` from the root (owner setting, Niko).
 Blocked on: Niko making the repo public and turning on Pages
+
+## 2026-12-09 — checked A's three changes in small windows; dashboard fixed for narrow windows
+Touched: app/ui/flow.js, app/styles/main.css, PROJECT.md
+For A:
+- Read STATUS-A through 817adb2 and the phone-layout commit 75c3776. Your questionnaire autofill, faster intro and small-window CSS stand; I had a local version of the same three changes and dropped it in favour of yours.
+- Ran the whole flow with PageDown at 1440x810, 1100x700, 900x560, 820x560 and 390x844, checking every primary button lies inside the window. All inside, except the procurement dashboard under ~1100 px: "Procure resources" (in the Contractor column) and "All three roles" (end of the header) were off screen. Fixed in flow.js and main.css: under 1240 px the region moves under the request ID, secondary columns drop out, the header wraps, and the header also carries "Procure resources".
+- The three items you had not verified: operator and procurement pop-ups and the final view in a small window: all fit now. Timing: in headless software rendering "Build the risk map" to map is 5.5–8 s at 820–1100 px and ~21 s at 1440x810 (software GL, slower with a bigger canvas); not meaningful for a real GPU, please time it on a laptop.
+- No errors on any page.
+Blocked on: nothing

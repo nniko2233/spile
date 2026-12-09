@@ -273,45 +273,77 @@
       status: 'Verified', contractor: 'Forestry firm B', planned: '4 Nov → 8 Nov', est: '9,800', order: '9,650', po: 'PO-4500098', invoice: 'Matched', evidence: '12 photos', verified: '12 Nov' },
   ];
 
+  /**
+   * The dashboard columns of spec 03, grouped What / When / Who / Money / Done.
+   * Each column draws its own cell. In a narrow window (under 1240 px) the
+   * region moves under the request ID and the columns that are empty or
+   * secondary for an open job drop out, so Contractor, where "Procure resources"
+   * sits, is always on screen without scrolling sideways.
+   */
   const COLS = [
-    ['What', ['Request', 'Region · asset', 'Risk', 'Scope', 'Flags']],
-    ['When', ['Window', 'Status']],
-    ['Who', ['Contractor', 'Planned dates']],
-    ['Money', ['Estimate €', 'Order €', 'Order no.', 'Invoice']],
-    ['Done', ['Evidence', 'Verified']],
+    ['What', [
+      ['Request', r => h('td', null, r.mine ? h('button.dash-link', { type: 'button', text: r.id, onclick: openRequest }) : h('b', { text: r.id }),
+        narrow() && h('small.dash-sub', { text: r.where }))],
+      ['Region · asset', r => h('td', { text: r.where }), 'wide'],
+      ['Risk', r => h('td', null, h('i.dot', { style: `background:${SPILE.CLASS_COLOR[r.risk]}` }))],
+      ['Scope', r => h('td', { text: r.scope })],
+      ['Flags', r => h('td', null, r.flags.map(flag))],
+    ]],
+    ['When', [
+      ['Window', r => h('td', { text: r.window })],
+      ['Status', r => h('td', null, h('span.status', { class: r.status === 'Assigned' && r.mine ? 'is-on' : '', text: r.status }))],
+    ]],
+    ['Who', [
+      ['Contractor', r => h('td', null, r.contractor ? r.contractor
+        : h('button.btn.btn-primary.dash-procure', { type: 'button', onclick: prOpen }, h('span', { text: 'Procure resources' })))],
+      ['Planned dates', r => h('td', { text: r.planned }), 'wide'],
+    ]],
+    ['Money', [
+      ['Estimate €', r => h('td.num', { text: r.est })],
+      ['Order €', r => h('td.num', { text: r.order }), 'wide'],
+      ['Order no.', r => h('td', { text: r.po }), 'wide'],
+      ['Invoice', r => h('td', { text: r.invoice }), 'wide'],
+    ]],
+    ['Done', [
+      ['Evidence', r => h('td', { text: r.evidence }), 'wide'],
+      ['Verified', r => h('td', { text: r.verified }), 'wide'],
+    ]],
   ];
+  const narrow = () => window.innerWidth < 1240;
+  const visibleCols = () => COLS.map(([g, cs]) => [g, cs.filter(c => !(narrow() && c[2] === 'wide'))]).filter(([, cs]) => cs.length);
 
-  let prRoot, prStep = 0, prPop = null, prSheet = null;
+  let prRoot, prStep = 0, prPop = null, prSheet = null, prAssigned = false;
 
   function drawDashboard(assigned, flash) {
-    const data = rows(assigned);
+    prAssigned = assigned;
+    const data = rows(assigned), cols = visibleCols();
     const count = s => data.filter(r => r.status === s).length;
-    const sheet = h('div.dash.glass', null,
+    const sheet = h('div.dash.glass', { class: narrow() ? 'is-narrow' : '' },
       h('header.dash-head', null,
         h('div', null, h('p.eyebrow', { text: 'Procurement' }), h('h2', { text: 'Cutting requests' })),
         h('ul.dash-stats', null, [['In procurement', count('In procurement')], ['Assigned', count('Assigned')], ['Verified', count('Verified')], ['Invoices disputed', 0]]
           .map(([t, n]) => h('li', null, h('b', { text: String(n) }), t))),
-        assigned && h('button.btn.btn-primary', { type: 'button', onclick: () => bus.emit(E.FINAL_OPEN, {}) }, h('span', { text: 'All three roles' }))),
+        assigned
+          ? h('button.btn.btn-primary', { type: 'button', onclick: () => bus.emit(E.FINAL_OPEN, {}) }, h('span', { text: 'All three roles' }))
+          // In a narrow window the row's button can sit off to the side: the header carries the same action.
+          : narrow() && h('button.btn.btn-primary.dash-head-procure', { type: 'button', onclick: prOpen }, h('span', { text: 'Procure resources' }))),
       h('div.dash-scroll', null, h('table.dash-table', null,
         h('thead', null,
-          h('tr.dash-groups', null, COLS.map(([g, cs]) => h('th', { colspan: String(cs.length), text: g }))),
-          h('tr', null, COLS.flatMap(([, cs]) => cs).map(t => h('th', { text: t })))),
+          h('tr.dash-groups', null, cols.map(([g, cs]) => h('th', { colspan: String(cs.length), text: g }))),
+          h('tr', null, cols.flatMap(([, cs]) => cs).map(c => h('th', { text: c[0] })))),
         h('tbody', null, data.map(r => h('tr', { class: (r.mine ? 'is-mine' : '') + (r.mine && assigned && flash ? ' is-assigned' : '') },
-          h('td', null, r.mine ? h('button.dash-link', { type: 'button', text: r.id, onclick: openRequest }) : h('b', { text: r.id })),
-          h('td', { text: r.where }),
-          h('td', null, h('i.dot', { style: `background:${SPILE.CLASS_COLOR[r.risk]}` })),
-          h('td', { text: r.scope }),
-          h('td', null, r.flags.map(flag)),
-          h('td', { text: r.window }),
-          h('td', null, h('span.status', { class: r.status === 'Assigned' && r.mine ? 'is-on' : '', text: r.status })),
-          h('td', null, r.contractor ? r.contractor
-            : h('button.btn.btn-primary.dash-procure', { type: 'button', onclick: prOpen }, h('span', { text: 'Procure resources' }))),
-          h('td', { text: r.planned }),
-          h('td.num', { text: r.est }), h('td.num', { text: r.order }), h('td', { text: r.po }), h('td', { text: r.invoice }),
-          h('td', { text: r.evidence }), h('td', { text: r.verified })))))));
+          cols.flatMap(([, cs]) => cs).map(c => c[1](r))))))));
     if (prSheet) { sheet.classList.add('is-still'); prSheet.replaceWith(sheet); } else prRoot.append(sheet);
     prSheet = sheet;
   }
+
+  // Redraw when the window crosses the narrow / wide line.
+  let wasNarrow = narrow();
+  window.addEventListener('resize', () => {
+    if (narrow() === wasNarrow) return;
+    wasNarrow = narrow();
+    if (SPILE.state.screen === 'procurement' && prSheet) drawDashboard(prAssigned, false);
+  });
 
   /** Request ID on the row: the operator's request, read only (spec 03, "Request detail"). */
   function openRequest() {
