@@ -22,6 +22,16 @@ outside `public/`.
 If Remotion cannot download its Chrome Headless Shell (blocked network), point
 it at any local Chromium: `--browser-executable=/path/to/chrome-headless-shell`.
 
+## Music
+
+`public/music/score.mp3` is generated, not downloaded: `music/score.py`
+synthesises it (Python 3 with numpy and scipy), with its cues written to the
+act times in `src/Film.tsx`. Change an act's length, then regenerate:
+
+```bash
+python3 music/score.py /tmp/score.wav && ffmpeg -y -i /tmp/score.wav -b:a 192k public/music/score.mp3
+```
+
 ## Layout
 
 ```

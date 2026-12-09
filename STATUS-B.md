@@ -161,3 +161,8 @@ Touched: video/src/** (scenes, Film), video/CREATIVE.md, PROJECT.md
 For A: none of your files changed.
 Blocked on: music choice (Kurt), team footage (11-12 Dec)
 
+## 2026-12-09 — promo film v2: original score
+Touched: video/music/score.py, video/public/music/score.mp3, video/src/Film.tsx, video/src/Root.tsx, video/README.md, PROJECT.md
+For A: none of your files changed.
+Blocked on: Kurt's listening notes
+

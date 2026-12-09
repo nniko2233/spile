@@ -686,4 +686,8 @@ Append-only. One line each: what was decided, why.
   frame. The ground is plain near-black (no glow); the deck's teal-violet-pink
   gradient appears once, as the rings when the tree hits the line. Film v1 is
   seven acts, 3:00, in `video/src/scenes/`.
+- **2026-12-09** The film's music is original, synthesised by
+  `video/music/score.py` (no samples, no third-party audio), so it meets the
+  organisers' copyright rule by construction. Cues are placed on the act
+  boundaries and key moments; changing an act's length means regenerating it.
 
