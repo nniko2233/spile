@@ -678,4 +678,8 @@ Append-only. One line each: what was decided, why.
 - **2026-12-09** Kurt (Niko agreed): the film opens on Spile, the dog SPILE is
   named after. He gets up out of his photo as a line drawing and walks through
   the film. Transport leads the story; the grid is what transport runs on.
+- **2026-12-09** Kurt: the film stays abstract like the reference: only dots,
+  lines and circles. The walking line-drawn dog and the traced outline were
+  tried and dropped as too literal. Spile's photo closes into one dot, and
+  that dot is Spile through the film.
 
