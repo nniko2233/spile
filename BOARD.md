@@ -29,6 +29,8 @@ Order matters: do your tasks top to bottom.
 | B9 | screen 8, operator: pin, "Request cutting job?", cutting request pop-up | done |
 | B10 | screen 9, procurement: "Procure resources?", assignment pop-up, dashboard | done |
 | B11 | screen 10, three roles, one pin | done |
+| B12 | promo film: Remotion app in `video/`, Studio running, creative proposal | done |
+| B13 | promo film: narrative, storyboard, look, animation (with Kurt) | todo |
 
 ## Checkpoints
 

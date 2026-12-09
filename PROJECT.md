@@ -411,6 +411,20 @@ spile/
 └── pipeline/           Python pipeline, inherited, never re-run
 ```
 
+## Promo film (`video/`)
+
+A separate promotional motion-graphics film, not the demo recording. It lives in
+`video/`, a self-contained Remotion (React) app with its own `package.json` and
+`node_modules`; nothing in the demo app loads it and it adds no dependency to the
+repo root. Outfit is bundled in `video/public/fonts/` so renders need no network.
+Renders go to `video/out/` and are git-ignored. Run: `cd video && npm install &&
+npm run dev` (Studio on port 3000).
+
+Status: setup only, one 5 s check composition (`SetupTest`). Creative direction
+is a proposal in `video/CREATIVE.md`; nothing in it holds until it is copied here.
+The film follows the Look and the UI rules of this file: risk colours only mean
+risk, the white ring only means progress, slogan "For Reliable Infrastructure".
+
 ## Shell and mount points
 
 `index.html` holds one empty `<section class="screen" id="screen-<name>"
@@ -645,3 +659,7 @@ Append-only. One line each: what was decided, why.
   the three views. "Demo data" moves to the top left on a phone, because every
   bottom edge is a sheet. Nothing changes above 640 px. Landscape phones get the
   desktop layout.
+- **2026-12-09** Kurt: a promotional film is made in Remotion, in its own
+  `video/` directory with its own dependencies, so the vanilla demo keeps no
+  build step. Outfit is bundled rather than fetched, because renders must not
+  depend on Google Fonts being reachable.

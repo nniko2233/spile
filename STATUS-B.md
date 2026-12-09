@@ -138,3 +138,11 @@ For A: none of your files changed. One `@media (max-width: 640px)` block at the 
 - Ran headless with `?auto=fast` at 390×844, 360×640 and 1440×900: full flow to screen 10, no page errors, no horizontal overflow.
 - The QR code points at https://nniko2233.github.io/spile/ and only works once the repo is public and GitHub Pages serves `main` from the root (owner setting, Niko).
 Blocked on: Niko making the repo public and turning on Pages
+
+## 2026-12-09 — B12: Remotion app for the promo film in `video/`
+Touched: video/ (new), PROJECT.md, BOARD.md
+For A: none of your files changed, and nothing in the demo loads `video/`. It is a self-contained Remotion app with its own package.json and node_modules (ignored by `video/.gitignore`); renders go to `video/out/`, also ignored. Root `.gitignore` unchanged.
+- Verified: `tsc` clean, Studio serves the `SetupTest` composition with no page errors, still and MP4 render with Outfit loaded from `video/public/fonts/`.
+- Creative direction is only a proposal (`video/CREATIVE.md`); it goes into PROJECT.md once Kurt agrees it.
+Blocked on: nothing
+

@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Remotion build and render output (renders are large; never commit them)
+out/
+dist/
+build/
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.gif
+*.wav
+*.mp3
+!public/**/*.mp3
+!public/**/*.wav
+
+# Temporary and cache files
+.remotion/
+.cache/
+*.log
+npm-debug.log*
+.tmp/
+tmp/
+
+# Environment and OS
+.env
+.env.*
+.DS_Store
+Thumbs.db
